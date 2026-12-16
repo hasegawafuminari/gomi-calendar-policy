@@ -1,6 +1,6 @@
 # プライバシーポリシー・利用規約
 
-最終更新：2026年12月16日
+最終更新：2026年12月17日
 
 この文書は、第1部「プライバシーポリシー」と第2部「利用規約」からなります。
 
@@ -58,7 +58,7 @@ Google の規約では、無料枠で送った内容と、その返答は、Goog
 
 ただし、次の場合は除きます。
 
-- あなたが運営者にお問い合わせ（アプリの「読み取りの誤りを報告」を含みます）をしたときに受け取る、氏名・メールアドレス・お問い合わせの内容。お問い合わせへの回答のためだけに使い、法令に基づく場合を除いて第三者に提供しません。
+- あなたが運営者にお問い合わせ（アプリの「読み取りの誤りを報告」を含みます）をしたときに受け取る、氏名・メールアドレス・お問い合わせの内容。お問い合わせへの回答のためだけに使い、法令に基づく場合を除いて第三者に提供しません。お問い合わせで受け取った情報の開示・訂正・利用停止などのご請求は、13節の窓口へお送りください。安全管理のために講じた措置は、求めに応じて遅滞なくお答えします。
 - Google Play が、あなたの端末の設定に応じて集める、アプリの不具合（クラッシュなど）、レビューの情報などは、Google での取り扱いによります。
 
 # 第2部 利用規約
@@ -97,6 +97,16 @@ Google の規約では、無料枠で送った内容と、その返答は、Goog
 ## 13. 運営者とお問い合わせ
 
 - 運営者：pejp.tech LLC（HASEGAWA FUMINARI GIJUTSUSHI JIMUSHO, LIMITED LIABILITY COMPANY）
+- 代表社員：長谷川文也
 - 所在地：3-1-16, NAKAMACHIDOORI, CHUO-KU, SUN BLDG. 502, KOBE 650-0027, JAPAN
 - メール：app@gijutusihasegawa.main.jp
 - お問い合わせフォーム：https://gijutusihasegawa.main.jp/contact-us/
+
+## 14. 使っている部品のライセンス
+
+このアプリは、PDF の文字を読むために PDFium（pdfrx を通して）を使っています。PDFium には次の部品が含まれます。
+
+- Portions of this software are copyright © The FreeType Project (www.freetype.org). All rights reserved.
+- This software is based in part on the work of the Independent JPEG Group.
+
+アプリで使っている部品のライセンスの全文は、アプリのこの画面のいちばん下にある「使っている部品のライセンス」から見られます。
